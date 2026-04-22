@@ -58,7 +58,7 @@ async function generatePDF() {
     }
 
     const pdfBytes = await pdfDoc.save();
-    download(pdfBytes, "forem_photos.pdf");
+    download(pdfBytes, "photos.pdf");
 }
 
 function download(data, filename) {
